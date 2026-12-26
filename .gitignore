@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+*.pem
+*.key
+*cookie*
+*token*
+*.sqlite
+*.db
+state/
+output/
+private/
+.DS_Store
